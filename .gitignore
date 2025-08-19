@@ -1,2 +1,6 @@
 *.so
 .cache
+compile_commands.json
+*.txt
+tests/*
+!tests/*.c
